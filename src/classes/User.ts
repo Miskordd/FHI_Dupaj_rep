@@ -11,25 +11,23 @@ export class User {
         this.email = email;
     }
 
-    // Getters
     public getId(): number {
         return this.id;
     }
-
     public getName(): string {
         return this.name;
     }
-
     public getEmail(): string {
         return this.email;
     }
-
-    // Setters
     public setName(name: string): void {
         this.name = name;
     }
-
     public setEmail(email: string): void {
         this.email = email;
     }
+
+    
+
+   
 }
